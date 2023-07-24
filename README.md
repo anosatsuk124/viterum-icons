@@ -11,4 +11,9 @@ Viterum's Personal Icons.
 - [SVG Outlined version](./viterum-outline.svg)
 
   - Created by @vericava (Twitter)
-  
+
+## Links
+
+- Persistent links:
+
+  - [GitHub Private](https://github.com/anosatsuk124/viterum-icons)
